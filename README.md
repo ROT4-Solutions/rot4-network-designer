@@ -1,2 +1,15 @@
-# rot4-network-designer
-Interactive network topology and IPv4 subnet planning tool by ROT4.
+# ROT4 Network Designer
+
+Build topology diagrams and validate IPv4 subnet plans.
+
+English-language, dependency-free client-side web application. Export JSON and use Print / PDF for a printable engineering report. All data stays in the browser until explicitly exported. No authentication or backend required.
+
+## Run
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
+node --test
+```
+Open http://127.0.0.1:8000. Enable GitHub Pages from main /docs.
+
+MIT license. https://rot4.com.eg. See on-page methodology for scope and limitations.
